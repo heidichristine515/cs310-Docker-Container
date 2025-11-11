@@ -1,0 +1,12 @@
+Container Docker Report
+By Heidi Blank
+
+1. What process did you follow for creating the dockerfile?
+- After creating the flask app and requirements, the dockerfile basically
+just put all the pieces together. This included making sure all the
+required packages were downloaded, like Python, and routing the app
+so it could be run from the container through port 5000.
+
+2. What docker commands did you use to run the image? 
+- I used docker build and docker run in order to both build the container and
+then run it on my server.
